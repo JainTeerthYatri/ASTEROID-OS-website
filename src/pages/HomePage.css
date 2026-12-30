@@ -1,0 +1,315 @@
+.hero-section {
+  padding: 54px 0 88px;
+  position: relative;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1.15fr;
+  gap: 44px;
+  align-items: center;
+}
+
+.hero-brand-lockup {
+  margin-bottom: 22px;
+}
+
+.hero-title {
+  font-size: clamp(2.4rem, 5vw, 4.1rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.06;
+  margin-bottom: 20px;
+}
+
+.hero-title-accent {
+  background: var(--grad-violet-cyan);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero-subtitle {
+  font-size: 1.14rem;
+  color: var(--text-secondary);
+  max-width: 540px;
+  margin-bottom: 30px;
+  line-height: 1.65;
+}
+
+.hero-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 32px;
+}
+
+.hero-telemetry {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  max-width: 520px;
+}
+
+.hero-stat {
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background: rgba(232, 237, 255, 0.03);
+  border: 1px solid var(--border-subtle);
+}
+
+.hero-stat-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.hero-stat-value {
+  font-family: var(--font-heading);
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--text-stellar);
+}
+
+/* 3D Futuristic OS Preview Frame */
+.hero-preview-stage {
+  perspective: 1400px;
+}
+
+.os-preview-card {
+  position: relative;
+  border-radius: var(--radius-lg);
+  padding: 12px;
+  background: linear-gradient(145deg, rgba(147, 51, 255, 0.2), rgba(0, 200, 255, 0.14));
+  border: 1px solid var(--border-violet);
+  box-shadow: 0 30px 70px rgba(7, 10, 24, 0.95), 0 0 48px rgba(147, 51, 255, 0.22);
+  transform-style: preserve-3d;
+  transition: transform 220ms ease-out, box-shadow var(--transition-med);
+}
+
+.os-preview-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 8px 12px;
+}
+
+.os-preview-dots {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.os-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.os-dot-violet {
+  background: var(--accent-violet);
+}
+
+.os-dot-cyan {
+  background: var(--accent-cyan);
+}
+
+.os-dot-stellar {
+  background: rgba(232, 237, 255, 0.5);
+}
+
+.os-preview-tabs {
+  display: inline-flex;
+  background: rgba(7, 10, 24, 0.78);
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  padding: 3px;
+  gap: 4px;
+}
+
+.os-preview-tab {
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  transition: all var(--transition-fast);
+}
+
+.os-preview-tab.is-active {
+  background: rgba(147, 51, 255, 0.28);
+  color: var(--text-stellar);
+  border: 1px solid rgba(147, 51, 255, 0.5);
+}
+
+.os-preview-viewport {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: #070A18;
+  border: 1px solid rgba(232, 237, 255, 0.12);
+  aspect-ratio: 16 / 9;
+}
+
+.os-preview-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.os-preview-caption {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 6px 2px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+/* Pillars & Intro Cards */
+.pillar-card {
+  padding: 30px;
+}
+
+.pillar-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.pillar-icon-violet {
+  background: rgba(147, 51, 255, 0.15);
+  border: 1px solid var(--border-violet);
+  color: var(--accent-violet);
+}
+
+.pillar-icon-cyan {
+  background: rgba(0, 200, 255, 0.14);
+  border: 1px solid var(--border-cyan);
+  color: var(--accent-cyan);
+}
+
+.pillar-icon-stellar {
+  background: rgba(232, 237, 255, 0.08);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-stellar);
+}
+
+.pillar-card h3 {
+  font-size: 1.32rem;
+  margin-bottom: 10px;
+}
+
+.pillar-card p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  margin-bottom: 18px;
+}
+
+.pillar-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent-cyan);
+}
+
+.pillar-link.violet {
+  color: var(--accent-violet);
+}
+
+/* Philosophy Split */
+.philosophy-panel {
+  padding: 40px;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 36px;
+  align-items: center;
+}
+
+.philosophy-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.philosophy-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: var(--radius-sm);
+  background: rgba(232, 237, 255, 0.025);
+  border: 1px solid var(--border-subtle);
+}
+
+.philosophy-item strong {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 0.98rem;
+  margin-bottom: 3px;
+}
+
+.philosophy-item span {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+/* Final CTA */
+.final-cta-box {
+  padding: 56px 40px;
+  text-align: center;
+  background: linear-gradient(155deg, rgba(147, 51, 255, 0.14), rgba(7, 10, 24, 0.88) 55%, rgba(0, 200, 255, 0.12));
+  border: 1px solid var(--border-violet);
+}
+
+.final-cta-box h2 {
+  font-size: clamp(1.9rem, 3.6vw, 2.8rem);
+  margin: 14px 0 14px;
+}
+
+.final-cta-box p {
+  max-width: 600px;
+  margin: 0 auto 28px;
+  color: var(--text-secondary);
+}
+
+.final-cta-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+@media (max-width: 1024px) {
+  .hero-grid,
+  .philosophy-panel {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-telemetry {
+    grid-template-columns: 1fr;
+  }
+  .philosophy-panel,
+  .final-cta-box {
+    padding: 28px 20px;
+  }
+}

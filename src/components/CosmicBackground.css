@@ -1,0 +1,51 @@
+.cosmic-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  background-color: var(--bg-obsidian);
+}
+
+.cosmic-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.cosmic-nebula {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(130px);
+  opacity: 0.22;
+}
+
+.cosmic-nebula-violet {
+  width: 680px;
+  height: 680px;
+  top: -180px;
+  left: -140px;
+  background: radial-gradient(circle, rgba(147, 51, 255, 0.75) 0%, transparent 70%);
+}
+
+.cosmic-nebula-cyan {
+  width: 600px;
+  height: 600px;
+  bottom: -160px;
+  right: -120px;
+  background: radial-gradient(circle, rgba(0, 200, 255, 0.65) 0%, transparent 70%);
+}
+
+.cosmic-orbital-ring {
+  position: absolute;
+  top: 12%;
+  left: 50%;
+  width: 1200px;
+  height: 460px;
+  transform: translateX(-50%) rotate(-8deg);
+  border-radius: 50%;
+  border: 1px solid rgba(147, 51, 255, 0.12);
+  box-shadow: 0 0 80px rgba(0, 200, 255, 0.05) inset;
+  animation: orbitPulse 10s ease-in-out infinite;
+}
