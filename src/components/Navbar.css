@@ -132,7 +132,8 @@
 }
 
 .nav-btn-download:hover {
-  background: #a34dff;
+  background: var(--accent-violet);
+  filter: brightness(1.12);
   box-shadow: 0 0 28px rgba(147, 51, 255, 0.65);
   transform: translateY(-1px);
 }

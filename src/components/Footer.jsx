@@ -53,16 +53,16 @@ export function Footer() {
             <ul>
               <li>
                 <a
-                  href="https://github.com/JainTeerthYatri/ASTEROID-OS-website"
+                  href="https://github.com/JainTeerthYatri/ASTEROID-OS"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  <GitBranch size={14} /> GitHub Repository
+                  <GitBranch size={14} /> ASTEROID OS Repo
                 </a>
               </li>
               <li>
                 <a
-                  href="https://github.com/JainTeerthYatri/ASTEROID-OS-website/issues"
+                  href="https://github.com/JainTeerthYatri/ASTEROID-OS/issues"
                   target="_blank"
                   rel="noopener noreferrer"
                 >

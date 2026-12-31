@@ -75,13 +75,13 @@ export function CommunityPage() {
                 under JainTeerthYatri.
               </p>
               <a
-                href="https://github.com/JainTeerthYatri/ASTEROID-OS-website"
+                href="https://github.com/JainTeerthYatri/ASTEROID-OS"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="pillar-link violet"
                 style={{ marginTop: 'auto' }}
               >
-                Open GitHub <ExternalLink size={14} />
+                Open ASTEROID-OS Repo <ExternalLink size={14} />
               </a>
             </article>
 
@@ -129,7 +129,7 @@ export function CommunityPage() {
                 GitHub Issues.
               </p>
               <a
-                href="https://github.com/JainTeerthYatri/ASTEROID-OS-website/issues"
+                href="https://github.com/JainTeerthYatri/ASTEROID-OS/issues"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="pillar-link"

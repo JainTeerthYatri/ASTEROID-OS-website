@@ -58,12 +58,12 @@ export function DownloadPage() {
             </p>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px' }}>
               <a
-                href="https://github.com/JainTeerthYatri/ASTEROID-OS-website"
+                href="https://github.com/JainTeerthYatri/ASTEROID-OS"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn btn-primary"
               >
-                Follow on GitHub <ExternalLink size={15} />
+                Follow ASTEROID OS on GitHub <ExternalLink size={15} />
               </a>
               <Link to="/os" className="btn btn-secondary">
                 Inspect Architecture Roadmap

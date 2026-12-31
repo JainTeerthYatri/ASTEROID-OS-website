@@ -30,7 +30,7 @@ const ARCHITECTURE_MODULES = [
     title: 'Hardware Compatibility',
     status: 'Planned Milestone',
     statusTone: 'neutral',
-    desc: 'Targeting modern x86_64 multi-core processors, NVMe storage pipelines, and dedicated Vulkan/Direct-compute GPU acceleration.',
+    desc: 'Targeting modern x86_64 systems (8 GB min RAM, 12 GB max base storage target, ≤500 MB preferred idle RAM), NVMe storage, and integrated Intel/UHD-class + Vulkan graphics.',
   },
   {
     icon: Shield,

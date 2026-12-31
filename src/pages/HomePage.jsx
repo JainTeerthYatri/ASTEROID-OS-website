@@ -280,6 +280,99 @@ export function HomePage() {
         </div>
       </section>
 
+      {/* PRODUCT HIGHLIGHTS */}
+      <section className="section-compact">
+        <div className="container">
+          <div className="section-header reveal">
+            <span className="mono-label">PRODUCT HIGHLIGHTS</span>
+            <h2 className="section-title">Engineered Targets. Real Foundations.</h2>
+            <p className="section-subtitle">
+              Designed from the ground up to stay dramatically lighter than mainstream
+              desktop operating systems while delivering gaming speed and AI readiness.
+            </p>
+          </div>
+
+          <div className="grid-4 reveal">
+            <article className="glass-panel" style={{ padding: '24px' }}>
+              <span className="mono-label" style={{ color: 'var(--accent-violet)', display: 'block', marginBottom: '8px' }}>
+                IDLE MEMORY TARGET
+              </span>
+              <h3 style={{ fontSize: '1.7rem', marginBottom: '8px' }}>&le; 500 MB</h3>
+              <p style={{ fontSize: '0.88rem', color: 'var(--text-secondary)' }}>
+                Preferred idle RAM footprint (1 GB ceiling), leaving maximum memory for games and models.
+              </p>
+            </article>
+
+            <article className="glass-panel glass-panel-cyan" style={{ padding: '24px' }}>
+              <span className="mono-label" style={{ color: 'var(--accent-cyan)', display: 'block', marginBottom: '8px' }}>
+                BASE STORAGE TARGET
+              </span>
+              <h3 style={{ fontSize: '1.7rem', marginBottom: '8px' }}>&le; 12 GB</h3>
+              <p style={{ fontSize: '0.88rem', color: 'var(--text-secondary)' }}>
+                Compact base OS installation target with 8 GB minimum system RAM specification.
+              </p>
+            </article>
+
+            <article className="glass-panel" style={{ padding: '24px' }}>
+              <span className="mono-label" style={{ color: 'var(--accent-violet)', display: 'block', marginBottom: '8px' }}>
+                KERNEL FOUNDATION
+              </span>
+              <h3 style={{ fontSize: '1.7rem', marginBottom: '8px' }}>Scratch C</h3>
+              <p style={{ fontSize: '0.88rem', color: 'var(--text-secondary)' }}>
+                Independent x86_64 C kernel — not Linux — with custom VMM, scheduler, and drivers.
+              </p>
+            </article>
+
+            <article className="glass-panel glass-panel-cyan" style={{ padding: '24px' }}>
+              <span className="mono-label" style={{ color: 'var(--accent-cyan)', display: 'block', marginBottom: '8px' }}>
+                NETWORK &amp; CRYPTO
+              </span>
+              <h3 style={{ fontSize: '1.7rem', marginBottom: '8px' }}>TLS 1.3</h3>
+              <p style={{ fontSize: '0.88rem', color: 'var(--text-secondary)' }}>
+                Stateful ASTEROID Firewall, OpenSSL 3.5.10 Ring 3 BIO, Roughtime, and strict X.509/CRL.
+              </p>
+            </article>
+          </div>
+
+          <div
+            className="glass-panel reveal"
+            style={{
+              marginTop: '24px',
+              padding: '28px',
+              display: 'grid',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+              gap: '28px',
+              alignItems: 'center',
+              borderColor: 'var(--border-cyan)',
+            }}
+          >
+            <div style={{ borderRadius: 'var(--radius-md)', overflow: 'hidden', border: '1px solid var(--border-violet)' }}>
+              <img
+                src="/assets/boot_screen.png"
+                alt="ASTEROID OS infinity orbital boot sequence"
+                loading="lazy"
+              />
+            </div>
+            <div>
+              <span className="mono-label" style={{ color: 'var(--accent-cyan)', display: 'block', marginBottom: '8px' }}>
+                BOOT EXPERIENCE &amp; HYBRID AI
+              </span>
+              <h3 style={{ fontSize: '1.55rem', marginBottom: '10px' }}>
+                Orbital Boot. Instant Clarity.
+              </h3>
+              <p style={{ color: 'var(--text-secondary)', marginBottom: '18px' }}>
+                From the infinity-inspired boot sequence to the 3D glassmorphic desktop,
+                ASTEROID OS pairs integrated Intel/UHD-class graphics support with
+                local and online AI execution paths.
+              </p>
+              <Link to="/features" className="btn btn-secondary">
+                Explore All Features <ArrowRight size={15} />
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* FINAL CTA */}
       <section className="section">
         <div className="container">

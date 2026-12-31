@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import { CosmicBackground } from './components/CosmicBackground';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
@@ -11,6 +11,25 @@ import { FeaturesPage } from './pages/FeaturesPage';
 import { DownloadPage } from './pages/DownloadPage';
 import { CommunityPage } from './pages/CommunityPage';
 
+function AnimatedRoutes() {
+  const location = useLocation();
+  return (
+    <div key={location.pathname} className="page-transition">
+      <Routes location={location}>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/os" element={<TheOSPage />} />
+        <Route path="/gaming" element={<GamingPage />} />
+        <Route path="/ai-hub" element={<AIHubPage />} />
+        <Route path="/security" element={<SecurityPage />} />
+        <Route path="/features" element={<FeaturesPage />} />
+        <Route path="/download" element={<DownloadPage />} />
+        <Route path="/community" element={<CommunityPage />} />
+        <Route path="*" element={<Navigate to="/" replace />} />
+      </Routes>
+    </div>
+  );
+}
+
 export function App() {
   return (
     <BrowserRouter>
@@ -18,17 +37,7 @@ export function App() {
         <CosmicBackground />
         <Navbar />
         <main className="main-content">
-          <Routes>
-            <Route path="/" element={<HomePage />} />
-            <Route path="/os" element={<TheOSPage />} />
-            <Route path="/gaming" element={<GamingPage />} />
-            <Route path="/ai-hub" element={<AIHubPage />} />
-            <Route path="/security" element={<SecurityPage />} />
-            <Route path="/features" element={<FeaturesPage />} />
-            <Route path="/download" element={<DownloadPage />} />
-            <Route path="/community" element={<CommunityPage />} />
-            <Route path="*" element={<Navigate to="/" replace />} />
-          </Routes>
+          <AnimatedRoutes />
         </main>
         <Footer />
       </div>
