@@ -10,14 +10,14 @@ import {
   Terminal,
   Zap,
 } from 'lucide-react';
-import { AsteroidLogo } from '../components/AsteroidLogo';
+import { OrbitronLogo } from '../components/OrbitronLogo';
 import { usePageMeta } from '../hooks/usePageMeta';
 import { useScrollReveal } from '../hooks/useScrollReveal';
 import './HomePage.css';
 
 export function HomePage() {
   usePageMeta(
-    'ASTEROID OS — The Next Evolution of Computing',
+    'ORBITRON OS — The Next Evolution of Computing',
     'An independent, scratch-built operating system engineered for professional gamers, advanced AI users, and security-first performance.'
   );
   useScrollReveal('home');
@@ -42,7 +42,7 @@ export function HomePage() {
         <div className="container hero-grid">
           <div className="hero-copy">
             <div className="hero-brand-lockup">
-              <AsteroidLogo size={42} showWordmark={true} showTagline={true} />
+              <OrbitronLogo size={42} showWordmark={true} showTagline={true} />
             </div>
 
             <h1 className="hero-title">
@@ -58,7 +58,7 @@ export function HomePage() {
 
             <div className="hero-ctas">
               <Link to="/os" className="btn btn-primary" id="hero-explore-btn">
-                EXPLORE ASTEROID OS
+                EXPLORE ORBITRON OS
                 <ArrowRight size={17} />
               </Link>
               <Link to="/features" className="btn btn-secondary" id="hero-features-btn">
@@ -136,8 +136,8 @@ export function HomePage() {
                   }
                   alt={
                     previewMode === 'desktop'
-                      ? 'ASTEROID OS Desktop Environment showing System Performance, AI Hub assistant, Quick Tools, and Game Library'
-                      : 'ASTEROID OS Boot Screen with orbital infinity ring and Initializing Your Universe progress'
+                      ? 'ORBITRON OS Desktop Environment showing System Performance, AI Hub assistant, Quick Tools, and Game Library'
+                      : 'ORBITRON OS Boot Screen with orbital infinity ring and Initializing Your Universe progress'
                   }
                   className="os-preview-img"
                 />
@@ -146,7 +146,7 @@ export function HomePage() {
               <div className="os-preview-caption">
                 <span>
                   {previewMode === 'desktop'
-                    ? 'ASTEROID SHELL // GAMING MODE + AI HUB'
+                    ? 'ORBITRON SHELL // GAMING MODE + AI HUB'
                     : 'BOOTLOADER // INITIALIZING YOUR UNIVERSE'}
                 </span>
                 <span style={{ color: 'var(--accent-cyan)' }}>CONCEPT &amp; UI PREVIEW</span>
@@ -162,10 +162,10 @@ export function HomePage() {
       <section className="section">
         <div className="container">
           <div className="section-header reveal">
-            <span className="mono-label">THREE PILLARS OF ASTEROID OS</span>
+            <span className="mono-label">THREE PILLARS OF ORBITRON OS</span>
             <h2 className="section-title">Play. Create. Conquer.</h2>
             <p className="section-subtitle">
-              Every subsystem in ASTEROID OS is architected to eliminate background bloat,
+              Every subsystem in ORBITRON OS is architected to eliminate background bloat,
               prioritize deterministic frame pacing, and integrate native AI and security controls.
             </p>
           </div>
@@ -214,7 +214,7 @@ export function HomePage() {
               </span>
               <h3>Security-First Foundation</h3>
               <p>
-                ASTEROID Firewall, strict permission boundaries, encrypted storage architecture,
+                ORBITRON Firewall, strict permission boundaries, encrypted storage architecture,
                 and verified boot principles built into the OS rather than bolted on later.
               </p>
               <Link to="/security" className="pillar-link">
@@ -238,7 +238,7 @@ export function HomePage() {
               </h2>
               <p className="section-subtitle" style={{ marginBottom: '24px' }}>
                 Modern operating systems waste gigabytes of RAM and CPU cycles on telemetry,
-                adware, and legacy services. ASTEROID OS strips computing back to raw speed,
+                adware, and legacy services. ORBITRON OS strips computing back to raw speed,
                 clean interfaces, and transparent system control.
               </p>
               <Link to="/os" className="btn btn-ghost">
@@ -329,7 +329,7 @@ export function HomePage() {
               </span>
               <h3 style={{ fontSize: '1.7rem', marginBottom: '8px' }}>TLS 1.3</h3>
               <p style={{ fontSize: '0.88rem', color: 'var(--text-secondary)' }}>
-                Stateful ASTEROID Firewall, OpenSSL 3.5.10 Ring 3 BIO, Roughtime, and strict X.509/CRL.
+                Stateful ORBITRON Firewall, OpenSSL 3.5.10 Ring 3 BIO, Roughtime, and strict X.509/CRL.
               </p>
             </article>
           </div>
@@ -349,7 +349,7 @@ export function HomePage() {
             <div style={{ borderRadius: 'var(--radius-md)', overflow: 'hidden', border: '1px solid var(--border-violet)' }}>
               <img
                 src="/assets/boot_screen.png"
-                alt="ASTEROID OS infinity orbital boot sequence"
+                alt="ORBITRON OS infinity orbital boot sequence"
                 loading="lazy"
               />
             </div>
@@ -362,7 +362,7 @@ export function HomePage() {
               </h3>
               <p style={{ color: 'var(--text-secondary)', marginBottom: '18px' }}>
                 From the infinity-inspired boot sequence to the 3D glassmorphic desktop,
-                ASTEROID OS pairs integrated Intel/UHD-class graphics support with
+                ORBITRON OS pairs integrated Intel/UHD-class graphics support with
                 local and online AI execution paths.
               </p>
               <Link to="/features" className="btn btn-secondary">
@@ -380,10 +380,10 @@ export function HomePage() {
             <span className="mono-label" style={{ color: 'var(--accent-cyan)' }}>
               THIS IS A NEW UNIVERSE OF COMPUTING
             </span>
-            <h2>Ready to Explore ASTEROID OS?</h2>
+            <h2>Ready to Explore ORBITRON OS?</h2>
             <p>
               Follow our active engineering milestones, inspect the system architecture,
-              or join the developer community shaping ASTEROID OS.
+              or join the developer community shaping ORBITRON OS.
             </p>
             <div className="final-cta-actions">
               <Link to="/download" className="btn btn-primary">

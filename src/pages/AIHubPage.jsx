@@ -6,7 +6,7 @@ import './Pages.css';
 const AI_MODULES = [
   {
     icon: Bot,
-    title: 'ASTEROID AI Assistant',
+    title: 'ORBITRON AI Assistant',
     status: 'UI Designed / In R&D',
     desc: 'Context-aware desktop companion engineered to answer technical queries, summarize logs, and launch system workflows from the orbital shell.',
   },
@@ -44,8 +44,8 @@ const AI_MODULES = [
 
 export function AIHubPage() {
   usePageMeta(
-    'AI Hub — ASTEROID OS',
-    'Explore the Plasma Cyan AI Hub architecture of ASTEROID OS: local AI execution, cloud integration, and developer-first AI workspaces.'
+    'AI Hub — ORBITRON OS',
+    'Explore the Plasma Cyan AI Hub architecture of ORBITRON OS: local AI execution, cloud integration, and developer-first AI workspaces.'
   );
   useScrollReveal('ai-hub');
 
@@ -61,7 +61,7 @@ export function AIHubPage() {
             <span style={{ color: 'var(--accent-cyan)' }}>Plasma Cyan</span>.
           </h1>
           <p>
-            ASTEROID OS is designed for AI engineers, creators, and power users.
+            ORBITRON OS is designed for AI engineers, creators, and power users.
             Our AI Hub architecture unites local model execution and optional cloud
             workflows — with full transparency on what is in design versus active development.
           </p>
@@ -112,7 +112,7 @@ export function AIHubPage() {
       <section className="section-compact">
         <div className="container">
           <div className="terminal-box reveal" aria-label="AI Hub Architecture Blueprint">
-            <div><span className="terminal-prompt">asteroid@ai-hub</span>:~$ <span className="terminal-cmd">ai-runtime --inspect-architecture</span></div>
+            <div><span className="terminal-prompt">orbitron@ai-hub</span>:~$ <span className="terminal-cmd">ai-runtime --inspect-architecture</span></div>
             <div>[INFO] Runtime Mode     : Hybrid (Local VRAM Priority + Explicit Cloud Bridge)</div>
             <div>[INFO] Privacy Boundary : Zero background prompt telemetry</div>
             <div>[INFO] Workspace Target : Python 3.12 · CUDA/Vulkan Compute · Local Model Cache</div>

@@ -56,7 +56,7 @@ const FEATURES = [
     category: 'Security',
     icon: ShieldCheck,
     tone: 'cyan',
-    title: 'ASTEROID Firewall',
+    title: 'ORBITRON Firewall',
     desc: 'Granular per-app network rules and live socket inspection built into the core.',
   },
   {
@@ -98,8 +98,8 @@ const FEATURES = [
 
 export function FeaturesPage() {
   usePageMeta(
-    'Features — ASTEROID OS',
-    'Visual feature showcase of ASTEROID OS across Gaming, AI, Security, Performance, Customization, System Management, and Developer tools.'
+    'Features — ORBITRON OS',
+    'Visual feature showcase of ORBITRON OS across Gaming, AI, Security, Performance, Customization, System Management, and Developer tools.'
   );
   useScrollReveal('features');
 
@@ -119,7 +119,7 @@ export function FeaturesPage() {
           </span>
           <h1>Every Subsystem Designed With Purpose.</h1>
           <p>
-            Filter through the core capabilities of ASTEROID OS across gaming, AI,
+            Filter through the core capabilities of ORBITRON OS across gaming, AI,
             cybersecurity, performance, customization, system management, and developer tooling.
           </p>
         </div>

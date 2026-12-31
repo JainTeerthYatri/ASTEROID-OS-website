@@ -6,7 +6,7 @@ import './Pages.css';
 const SECURITY_PILLARS = [
   {
     icon: Flame,
-    title: 'ASTEROID Firewall',
+    title: 'ORBITRON Firewall',
     tag: 'NETWORK FILTER',
     desc: 'Stateful packet filtering and per-application outbound rules designed to give users complete visibility and control over every socket.',
   },
@@ -50,8 +50,8 @@ const SECURITY_PILLARS = [
 
 export function SecurityPage() {
   usePageMeta(
-    'Security — ASTEROID OS',
-    'Security-first operating system design: ASTEROID Firewall, encryption architecture, permission boundaries, and verified boot principles.'
+    'Security — ORBITRON OS',
+    'Security-first operating system design: ORBITRON Firewall, encryption architecture, permission boundaries, and verified boot principles.'
   );
   useScrollReveal('security');
 
@@ -64,7 +64,7 @@ export function SecurityPage() {
           </span>
           <h1>Hardened Control Without Compromising Speed.</h1>
           <p>
-            ASTEROID OS treats security as a foundational engineering discipline.
+            ORBITRON OS treats security as a foundational engineering discipline.
             Rather than making exaggerated promises, we build around verifiable
             least-privilege isolation, transparent networking, and standard cryptography.
           </p>

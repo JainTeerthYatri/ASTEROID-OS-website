@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { NavLink, Link, useLocation } from 'react-router-dom';
 import { Menu, X, Compass, Download } from 'lucide-react';
-import { AsteroidLogo } from './AsteroidLogo';
+import { OrbitronLogo } from './OrbitronLogo';
 import './Navbar.css';
 
 const NAV_ITEMS = [
@@ -29,8 +29,8 @@ export function Navbar() {
   return (
     <header className={`navbar-wrapper ${scrolled ? 'is-scrolled' : ''}`}>
       <nav className="navbar-floating" aria-label="Primary Navigation">
-        <Link to="/" className="navbar-brand" aria-label="ASTEROID OS Home">
-          <AsteroidLogo size={32} showWordmark={true} />
+        <Link to="/" className="navbar-brand" aria-label="ORBITRON OS Home">
+          <OrbitronLogo size={32} showWordmark={true} />
         </Link>
 
         <ul className="navbar-links">

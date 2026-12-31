@@ -29,8 +29,8 @@ const CONTRIBUTION_AREAS = [
 
 export function CommunityPage() {
   usePageMeta(
-    'Community — ASTEROID OS',
-    'Connect with the ASTEROID OS developer community, explore our GitHub repository, read architecture documentation, and contribute.'
+    'Community — ORBITRON OS',
+    'Connect with the ORBITRON OS developer community, explore our GitHub repository, read architecture documentation, and contribute.'
   );
   useScrollReveal('community');
 
@@ -43,7 +43,7 @@ export function CommunityPage() {
           </span>
           <h1>Built With Gamers, AI Engineers &amp; Systems Builders.</h1>
           <p>
-            ASTEROID OS is an independent project driven by engineering transparency.
+            ORBITRON OS is an independent project driven by engineering transparency.
             Track development updates, browse our repositories, report issues, or
             contribute to the next generation of high-performance computing.
           </p>
@@ -81,7 +81,7 @@ export function CommunityPage() {
                 className="pillar-link violet"
                 style={{ marginTop: 'auto' }}
               >
-                Open ASTEROID-OS Repo <ExternalLink size={14} />
+                Open ORBITRON-OS Repo <ExternalLink size={14} />
               </a>
             </article>
 

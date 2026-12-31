@@ -25,7 +25,7 @@ export function CosmicBackground() {
         const tone = Math.random();
         let color = '232, 237, 255'; // Stellar White
         if (tone > 0.78) color = '0, 200, 255'; // Plasma Cyan
-        else if (tone > 0.56) color = '147, 51, 255'; // Asteroid Violet
+        else if (tone > 0.56) color = '147, 51, 255'; // Orbitron Violet
 
         return {
           x: Math.random() * window.innerWidth,

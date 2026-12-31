@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
   <rect width="64" height="64" rx="12" fill="#070A18" />
   <defs>
-    <linearGradient id="asteroidGrad" x1="10" y1="54" x2="54" y2="10" gradientUnits="userSpaceOnUse">
+    <linearGradient id="orbitronGrad" x1="10" y1="54" x2="54" y2="10" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#9333FF" />
       <stop offset="100%" stop-color="#00C8FF" />
     </linearGradient>
   </defs>
   <path
     d="M32 8L54 52H41.5L32 32.5L22.5 52H10L32 8Z"
-    fill="url(#asteroidGrad)"
+    fill="url(#orbitronGrad)"
   />
   <path
     d="M23.5 41.5L38 35.5L32 25L23.5 41.5Z"

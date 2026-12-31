@@ -1,4 +1,4 @@
-export function AsteroidLogo({ size = 34, showWordmark = true, showTagline = false }) {
+export function OrbitronLogo({ size = 34, showWordmark = true, showTagline = false }) {
   return (
     <div style={{ display: 'inline-flex', alignItems: 'center', gap: '12px' }}>
       <svg
@@ -14,14 +14,14 @@ export function AsteroidLogo({ size = 34, showWordmark = true, showTagline = fal
         }}
       >
         <defs>
-          <linearGradient id="astLogoGrad" x1="8" y1="56" x2="56" y2="8" gradientUnits="userSpaceOnUse">
+          <linearGradient id="orbLogoGrad" x1="8" y1="56" x2="56" y2="8" gradientUnits="userSpaceOnUse">
             <stop offset="0%" stopColor="#9333FF" />
             <stop offset="100%" stopColor="#00C8FF" />
           </linearGradient>
         </defs>
         <path
           d="M32 6L56 54H42.5L32 32.5L21.5 54H8L32 6Z"
-          fill="url(#astLogoGrad)"
+          fill="url(#orbLogoGrad)"
         />
         <path d="M23.5 42.5L39 36L32 24.5L23.5 42.5Z" fill="#070A18" />
         <path d="M20.5 45.5L42 38.5L38 46.5H20.5V45.5Z" fill="#E8EDFF" fillOpacity="0.92" />
@@ -38,7 +38,7 @@ export function AsteroidLogo({ size = 34, showWordmark = true, showTagline = fal
               color: 'var(--text-stellar)',
             }}
           >
-            ASTEROID <span style={{ color: 'var(--accent-cyan)' }}>OS</span>
+            ORBITRON <span style={{ color: 'var(--accent-cyan)' }}>OS</span>
           </span>
           {showTagline && (
             <span

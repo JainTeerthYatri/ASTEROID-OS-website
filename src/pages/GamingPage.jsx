@@ -19,7 +19,7 @@ const GAMING_PILLARS = [
   {
     icon: Library,
     title: 'Unified Game Library',
-    tag: 'ASTEROID SHELL',
+    tag: 'ORBITRON SHELL',
     desc: 'Access installed titles, launch profiles, and per-game optimization presets from a sleek, controller-ready orbital library.',
   },
   {
@@ -44,7 +44,7 @@ const GAMING_PILLARS = [
 
 export function GamingPage() {
   usePageMeta(
-    'Gaming — ASTEROID OS',
+    'Gaming — ORBITRON OS',
     'Elite low-overhead gaming architecture with Gaming Mode, unified Game Library, and deterministic frame-time optimization.'
   );
   useScrollReveal('gaming');
@@ -61,7 +61,7 @@ export function GamingPage() {
             <span style={{ color: 'var(--accent-violet)' }}>Zero-Compromise</span> Gaming.
           </h1>
           <p>
-            Every millisecond matters. ASTEROID OS puts Asteroid Violet performance controls
+            Every millisecond matters. ORBITRON OS puts Orbitron Violet performance controls
             at the center of your rig — stripping away OS overhead so your GPU and CPU
             deliver pure, uninterrupted frame rates.
           </p>
@@ -120,7 +120,7 @@ export function GamingPage() {
             <div>
               <span className="mono-label" style={{ color: 'var(--accent-violet)', display: 'block', marginBottom: '10px' }}>
                 <Sparkles size={13} style={{ display: 'inline', marginRight: '6px' }} />
-                ASTEROID SHELL · GAME LIBRARY &amp; TELEMETRY
+                ORBITRON SHELL · GAME LIBRARY &amp; TELEMETRY
               </span>
               <h2 className="section-title" style={{ fontSize: '1.8rem' }}>
                 Live System Performance Overlay
@@ -133,7 +133,7 @@ export function GamingPage() {
             <div style={{ borderRadius: 'var(--radius-md)', overflow: 'hidden', border: '1px solid var(--border-violet)' }}>
               <img
                 src="/assets/main_screen.png"
-                alt="ASTEROID OS Desktop UI highlighting Gaming Mode and Game Library"
+                alt="ORBITRON OS Desktop UI highlighting Gaming Mode and Game Library"
                 loading="lazy"
               />
             </div>

@@ -37,7 +37,7 @@ const ARCHITECTURE_MODULES = [
     title: 'Security-First Architecture',
     status: 'Core Architecture',
     statusTone: 'violet',
-    desc: 'Capability-based process isolation, strict permission boundaries, and integrated ASTEROID Firewall enforcement at the system layer.',
+    desc: 'Capability-based process isolation, strict permission boundaries, and integrated ORBITRON Firewall enforcement at the system layer.',
   },
   {
     icon: GitBranch,
@@ -58,7 +58,7 @@ const ROADMAP = [
   },
   {
     phase: 'PHASE 02 · SHELL & GRAPHICS',
-    title: 'ASTEROID Compositor & Desktop Environment',
+    title: 'ORBITRON Compositor & Desktop Environment',
     desc: 'Orbital shell UI, system performance monitor widgets, and hardware-accelerated display pipeline.',
     badge: 'UI Designed / Building',
     tone: 'violet',
@@ -81,8 +81,8 @@ const ROADMAP = [
 
 export function TheOSPage() {
   usePageMeta(
-    'The OS — ASTEROID OS Architecture & Philosophy',
-    'Explore the scratch-built kernel architecture, lightweight design, hardware targets, and transparent development roadmap of ASTEROID OS.'
+    'The OS — ORBITRON OS Architecture & Philosophy',
+    'Explore the scratch-built kernel architecture, lightweight design, hardware targets, and transparent development roadmap of ORBITRON OS.'
   );
   useScrollReveal('the-os');
 
@@ -95,7 +95,7 @@ export function TheOSPage() {
           </span>
           <h1>Built From Scratch for Pure Performance.</h1>
           <p>
-            ASTEROID OS is an independent operating system engineered from the ground up.
+            ORBITRON OS is an independent operating system engineered from the ground up.
             Below we clearly distinguish our active core architecture from upcoming planned
             milestones — no exaggerated claims, just transparent engineering.
           </p>

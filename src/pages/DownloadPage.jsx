@@ -6,8 +6,8 @@ import './Pages.css';
 
 export function DownloadPage() {
   usePageMeta(
-    'Download & Release Status — ASTEROID OS',
-    'Official ASTEROID OS release status, target system requirements, installation workflow, and cryptographic verification policy.'
+    'Download & Release Status — ORBITRON OS',
+    'Official ORBITRON OS release status, target system requirements, installation workflow, and cryptographic verification policy.'
   );
   useScrollReveal('download');
 
@@ -20,7 +20,7 @@ export function DownloadPage() {
           </span>
           <h1>Download &amp; Release Status</h1>
           <p>
-            We publish only verified, signed builds. ASTEROID OS is currently in active
+            We publish only verified, signed builds. ORBITRON OS is currently in active
             pre-release engineering — no fabricated version numbers or placeholder ISO
             downloads are listed here.
           </p>
@@ -52,7 +52,7 @@ export function DownloadPage() {
               No Public Binary Release Available Yet
             </h2>
             <p style={{ color: 'var(--text-secondary)', marginBottom: '22px', maxWidth: '780px' }}>
-              ASTEROID OS is being built from scratch. Once the core kernel, compositor,
+              ORBITRON OS is being built from scratch. Once the core kernel, compositor,
               and installer pass internal stability and security checks, signed x86_64 images
               and SHA-256 checksums will be published here and on GitHub Releases.
             </p>
@@ -63,7 +63,7 @@ export function DownloadPage() {
                 rel="noopener noreferrer"
                 className="btn btn-primary"
               >
-                Follow ASTEROID OS on GitHub <ExternalLink size={15} />
+                Follow ORBITRON OS on GitHub <ExternalLink size={15} />
               </a>
               <Link to="/os" className="btn btn-secondary">
                 Inspect Architecture Roadmap
@@ -136,7 +136,7 @@ export function DownloadPage() {
               <p>
                 Future public alpha builds will ship as a bootable UEFI live image.
                 Users will verify the image checksum, flash it to a USB drive, boot into
-                the ASTEROID live environment, and run the guided partition &amp; encryption setup.
+                the ORBITRON live environment, and run the guided partition &amp; encryption setup.
               </p>
             </article>
 
@@ -156,7 +156,7 @@ export function DownloadPage() {
               </div>
               <h3>Verification &amp; Checksums</h3>
               <p>
-                Every official ASTEROID OS image will be accompanied by a published SHA-256
+                Every official ORBITRON OS image will be accompanied by a published SHA-256
                 checksum and cryptographic signature so you can verify file authenticity
                 before booting on bare metal.
               </p>
@@ -164,7 +164,7 @@ export function DownloadPage() {
           </div>
 
           <div className="terminal-box reveal" style={{ marginTop: '28px' }}>
-            <div><span className="terminal-prompt">$</span> <span className="terminal-cmd">sha256sum -c ASTEROID-OS-&lt;release&gt;.iso.sha256</span></div>
+            <div><span className="terminal-prompt">$</span> <span className="terminal-cmd">sha256sum -c ORBITRON-OS-&lt;release&gt;.iso.sha256</span></div>
             <div style={{ color: 'var(--text-muted)' }}># Example verification command — official checksums will be published alongside our first public release.</div>
           </div>
         </div>

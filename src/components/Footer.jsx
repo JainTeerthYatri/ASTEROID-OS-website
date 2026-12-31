@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { GitBranch, Terminal, Shield, Cpu } from 'lucide-react';
-import { AsteroidLogo } from './AsteroidLogo';
+import { OrbitronLogo } from './OrbitronLogo';
 import './Footer.css';
 
 export function Footer() {
@@ -9,8 +9,8 @@ export function Footer() {
       <hr className="cosmic-divider" />
       <div className="container footer-inner">
         <div className="footer-brand-col">
-          <Link to="/" aria-label="ASTEROID OS Home">
-            <AsteroidLogo size={36} showWordmark={true} showTagline={true} />
+          <Link to="/" aria-label="ORBITRON OS Home">
+            <OrbitronLogo size={36} showWordmark={true} showTagline={true} />
           </Link>
           <p className="footer-tagline-main">MORE POWER. LESS OVERHEAD.</p>
           <p className="footer-desc">
@@ -57,7 +57,7 @@ export function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  <GitBranch size={14} /> ASTEROID OS Repo
+                  <GitBranch size={14} /> ORBITRON OS Repo
                 </a>
               </li>
               <li>
@@ -76,7 +76,7 @@ export function Footer() {
 
       <div className="container footer-bottom">
         <p className="mono-code footer-copyright">
-          ASTEROID OS · PLAY. CREATE. CONQUER.
+          ORBITRON OS · PLAY. CREATE. CONQUER.
         </p>
         <p className="mono-code footer-status">
           STATUS: PRE-RELEASE ARCHITECTURE &amp; CORE DEVELOPMENT
