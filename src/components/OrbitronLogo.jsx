@@ -14,17 +14,42 @@ export function OrbitronLogo({ size = 34, showWordmark = true, showTagline = fal
         }}
       >
         <defs>
-          <linearGradient id="orbLogoGrad" x1="8" y1="56" x2="56" y2="8" gradientUnits="userSpaceOnUse">
+          <linearGradient id="orbRingGrad" x1="6" y1="48" x2="58" y2="16" gradientUnits="userSpaceOnUse">
             <stop offset="0%" stopColor="#9333FF" />
+            <stop offset="55%" stopColor="#E8EDFF" />
+            <stop offset="100%" stopColor="#00C8FF" />
+          </linearGradient>
+          <linearGradient id="orbSphereGrad" x1="16" y1="16" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor="#E8EDFF" />
+            <stop offset="50%" stopColor="#9333FF" stopOpacity="0.85" />
             <stop offset="100%" stopColor="#00C8FF" />
           </linearGradient>
         </defs>
+
+        {/* Back arc of the tilted orbital ring */}
         <path
-          d="M32 6L56 54H42.5L32 32.5L21.5 54H8L32 6Z"
-          fill="url(#orbLogoGrad)"
+          d="M11 40.5C6.5 34.5 14 23 27.5 16.5C41 10 54.5 10.5 58 17.5"
+          stroke="url(#orbRingGrad)"
+          strokeWidth="3.2"
+          strokeLinecap="round"
         />
-        <path d="M23.5 42.5L39 36L32 24.5L23.5 42.5Z" fill="#070A18" />
-        <path d="M20.5 45.5L42 38.5L38 46.5H20.5V45.5Z" fill="#E8EDFF" fillOpacity="0.92" />
+
+        {/* Core circular planet ring */}
+        <circle
+          cx="32"
+          cy="32"
+          r="15.5"
+          stroke="url(#orbSphereGrad)"
+          strokeWidth="5.2"
+        />
+
+        {/* Front arc of the tilted orbital ring */}
+        <path
+          d="M58 17.5C61.5 24.5 51.5 36.5 37.5 43.5C23.5 50.5 9.5 49.5 6.5 42.5C5.6 40.4 6.2 37.8 8 35"
+          stroke="url(#orbRingGrad)"
+          strokeWidth="3.8"
+          strokeLinecap="round"
+        />
       </svg>
 
       {showWordmark && (

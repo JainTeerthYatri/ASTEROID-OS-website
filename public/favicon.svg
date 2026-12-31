@@ -1,22 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
   <rect width="64" height="64" rx="12" fill="#070A18" />
   <defs>
-    <linearGradient id="orbitronGrad" x1="10" y1="54" x2="54" y2="10" gradientUnits="userSpaceOnUse">
+    <linearGradient id="orbFavRing" x1="6" y1="48" x2="58" y2="16" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#9333FF" />
+      <stop offset="55%" stop-color="#E8EDFF" />
+      <stop offset="100%" stop-color="#00C8FF" />
+    </linearGradient>
+    <linearGradient id="orbFavSphere" x1="16" y1="16" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E8EDFF" />
+      <stop offset="50%" stop-color="#9333FF" stop-opacity="0.85" />
       <stop offset="100%" stop-color="#00C8FF" />
     </linearGradient>
   </defs>
   <path
-    d="M32 8L54 52H41.5L32 32.5L22.5 52H10L32 8Z"
-    fill="url(#orbitronGrad)"
+    d="M11 40.5C6.5 34.5 14 23 27.5 16.5C41 10 54.5 10.5 58 17.5"
+    stroke="url(#orbFavRing)"
+    stroke-width="3.2"
+    stroke-linecap="round"
+  />
+  <circle
+    cx="32"
+    cy="32"
+    r="15.5"
+    stroke="url(#orbFavSphere)"
+    stroke-width="5.2"
   />
   <path
-    d="M23.5 41.5L38 35.5L32 25L23.5 41.5Z"
-    fill="#070A18"
-  />
-  <path
-    d="M21 44L41 37.5L37.5 45H21V44Z"
-    fill="#E8EDFF"
-    fill-opacity="0.9"
+    d="M58 17.5C61.5 24.5 51.5 36.5 37.5 43.5C23.5 50.5 9.5 49.5 6.5 42.5C5.6 40.4 6.2 37.8 8 35"
+    stroke="url(#orbFavRing)"
+    stroke-width="3.8"
+    stroke-linecap="round"
   />
 </svg>
